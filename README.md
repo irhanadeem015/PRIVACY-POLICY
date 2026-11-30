@@ -1,169 +1,247 @@
-# PRIVACY POLICY
-**TinyPlay Games**
+# Privacy Policy – TinyPlay Games
 
-**Effective Date:** October 12, 2026  
-**Last Updated:** October 12, 2026
+**Game:** Fruit Merge  
+**Developer:** TinyPlay Games  
+**Effective Date:** December 1, 2026  
+**Last Updated:** December 1, 2026
 
-## 1. INTRODUCTION
+## 1. Introduction
 
-Welcome to TinyPlay Games.
+TinyPlay Games ("we", "us", or "our") respects your privacy. This Privacy Policy explains how information is collected, used, stored, and shared when you use our mobile game, **Fruit Merge**, available through Google Play.
 
-This Privacy Policy explains how TinyPlay Games ("we," "us," or "our") handles information when you use our mobile games, including **Fruit Merge**, available on the Google Play Store.
+This policy applies to information processed through the game, including information handled by third-party services integrated into the game.
 
-We respect your privacy and aim to collect only the information necessary to provide our games and their features.
+By using Fruit Merge, you acknowledge that you have read this Privacy Policy.
 
-## 2. INFORMATION WE COLLECT
+## 2. Information We Collect
 
-### Player Profile and Leaderboard Information
+### A. Gameplay and Leaderboard Information
 
-Our games may allow players to create a profile and participate in an online leaderboard.
+Fruit Merge uses Unity Gaming Services Leaderboards to provide online leaderboard features.
 
-For these features, we collect and process only the following gameplay-related information:
+Depending on the features you use, the following information may be processed:
 
-- **Username:** The player-selected username used to identify the player on the leaderboard.
-- **Game Score:** Scores earned during gameplay for ranking purposes.
-- **Leaderboard Ranking:** The player's position on the leaderboard, calculated from game scores.
-- **Selected Avatar:** If applicable, the avatar chosen by the player for their game profile.
+- Player-selected username or display name.
+- Selected profile avatar, where available.
+- Game scores and leaderboard rankings.
+- Unity Player ID, an identifier used by Unity Gaming Services.
+- IP address, which may be processed by Unity to provide and secure its services.
 
-Usernames, selected avatars, scores, and rankings may be visible to other players through the public leaderboard.
+Your username, avatar, score, and ranking may be visible to other players through public leaderboard features.
 
-Players should avoid including sensitive personal information in their usernames.
+Please avoid using your real name, contact details, or other sensitive information in your public username.
 
-### Personal Information We Do Not Directly Request
+### B. Advertising and Device Information
 
-TinyPlay Games does not directly request the following information to use its basic gameplay or leaderboard features:
+Fruit Merge displays advertisements provided by Google AdMob.
 
-- Real names
-- Email addresses
-- Phone numbers
-- Home addresses
-- Passwords
-- Payment card or banking information
-- Precise geographical location
+Google Mobile Ads and its advertising partners may automatically collect or process information such as:
 
-Players may contact us voluntarily by email, in which case we will receive the information they choose to provide.
+- IP address and approximate location derived from it.
+- Advertising identifiers and other device identifiers.
+- App interactions, including ad views, taps, and app activity.
+- Device information and technical characteristics.
+- Diagnostic, performance, and crash-related information.
+- Information used for advertising delivery, measurement, frequency management, and fraud prevention.
 
-### Advertising and Automatically Collected Information
+Depending on your location, applicable law, consent choices, and advertising settings, this information may be used to provide personalized or non-personalized advertisements.
 
-Our games may display advertisements provided by Google AdMob.
+Google and its advertising partners process information according to their own privacy policies and applicable settings.
 
-Although TinyPlay Games does not directly request additional personal information for gameplay, third-party advertising services may automatically collect certain technical information, including:
-
-- Device identifiers and advertising identifiers
-- IP addresses
-- Advertising interactions
-- App performance and diagnostic information
-- Information necessary for advertising, measurement, and fraud prevention
-
-The collection and processing of this information are governed by the relevant third-party provider's privacy practices.
-
-## 3. HOW WE USE INFORMATION
-
-We use player profile and gameplay information only to:
-
-- Display player-selected usernames and avatars.
-- Record game scores.
-- Calculate and display leaderboard rankings.
-- Maintain the functionality of profiles and leaderboards.
-- Respond to player support requests.
-
-We do not use player-selected usernames for unrelated marketing purposes.
-
-Advertising providers may process technical information to serve advertisements, measure their effectiveness, and protect against fraudulent activity.
-
-## 4. LEADERBOARD AND PUBLIC VISIBILITY
-
-Our games may include online leaderboards that display player achievements.
-
-When players participate in a leaderboard, the following information may be visible to other players:
-
-- Their selected username
-- Their selected avatar, if applicable
-- Their game score
-- Their leaderboard ranking
-
-We do not intentionally display players' real names, email addresses, phone numbers, or other sensitive personal information on the leaderboard.
-
-Players are responsible for choosing usernames that do not reveal private information.
-
-## 5. THIRD-PARTY SERVICES
-
-Our games may use third-party services, including Google AdMob, to provide advertising functionality.
-
-These services may process information according to their own privacy policies.
-
-For more information about Google's privacy practices, please visit:
-
+Google privacy information:
 https://policies.google.com/privacy
 
+How Google uses information from apps that use its services:
+https://policies.google.com/technologies/partner-sites
+
+Google advertising technology:
 https://policies.google.com/technologies/ads
 
-We do not sell player-selected usernames or leaderboard data to third parties.
+### C. Consent and Privacy Choices
 
-Information necessary for providing leaderboard functionality may be processed by the service used to operate the leaderboard.
+Fruit Merge uses Google's User Messaging Platform (UMP) to manage applicable advertising consent and privacy choices.
 
-We encourage users to review the privacy policies of any applicable third-party services.
+Depending on your location and applicable legal requirements, you may be shown a consent or privacy message.
 
-## 6. DATA STORAGE AND SECURITY
+The consent process may allow you to make choices about the use of personal information for advertising purposes, including personalized advertising where applicable.
 
-We take reasonable measures to protect the player information used for profile and leaderboard functionality.
+Where required, the game provides a Privacy Choices option so that you can review or change your privacy preferences.
 
-We aim to limit the collection and storage of information to what is necessary for operating these features.
+Your choices may affect the types of advertisements that can be shown to you.
 
-However, no electronic storage or internet transmission method can be guaranteed to be completely secure.
+Google UMP documentation:
+https://developers.google.com/admob/ump
 
-## 7. DATA RETENTION AND DELETION
+### D. In-App Purchases
 
-Player usernames, avatars, scores, and leaderboard information may be retained for as long as necessary to maintain profile and leaderboard functionality.
+Fruit Merge may offer in-app purchases, such as an option to remove advertisements.
 
-Players may request the removal of their username and associated leaderboard information by contacting us at:
+Payments are processed through Google Play's billing services. We do not receive or store your complete payment card or banking details.
+
+Google Play may provide us with transaction or purchase-status information necessary to verify and provide purchased features.
+
+Google Play privacy information:
+https://policies.google.com/privacy
+
+### E. Information You Send Us
+
+If you contact us by email, we receive the information you voluntarily include in your message, such as your email address and the contents of your request.
+
+We use this information to respond to your inquiry and provide support.
+
+### F. Information We Do Not Directly Request
+
+We do not ask players to provide the following information for ordinary gameplay:
+
+- Real-world home address.
+- Phone number.
+- Passwords for personal accounts.
+- Payment card or banking details.
+
+However, third-party services may independently process technical information as described in this policy.
+
+## 3. How We Use Information
+
+We and our service providers may process information for the following purposes:
+
+- Operating the game and its features.
+- Maintaining player profiles and online leaderboards.
+- Recording scores and displaying rankings.
+- Providing and displaying advertisements.
+- Measuring advertising performance.
+- Preventing invalid activity, fraud, and abuse.
+- Managing applicable advertising consent and privacy choices.
+- Processing and verifying in-app purchases.
+- Diagnosing technical problems and improving game stability.
+- Responding to support and privacy requests.
+- Meeting applicable legal obligations.
+
+We do not use leaderboard usernames for unrelated direct marketing.
+
+## 4. How Information Is Shared
+
+We do not sell players' personal information.
+
+Information may be shared with or processed by the following service providers when necessary to operate the game:
+
+**Google AdMob and Google services**
+
+Google may process device identifiers, IP addresses, app interactions, diagnostics, and advertising-related information to provide advertising, measurement, security, and related services.
+
+**Unity Gaming Services**
+
+Unity processes information necessary to provide leaderboard functionality, including Unity Player IDs and IP addresses. Player names, scores, and other leaderboard information may also be processed to provide ranking features.
+
+Unity privacy information:
+https://unity.com/legal/privacy-policy
+
+**Google Play**
+
+Google Play processes information necessary to distribute the game and handle in-app purchases.
+
+These providers process information under their own applicable terms, privacy policies, and data-processing arrangements.
+
+## 5. Public Leaderboards
+
+If you participate in a leaderboard, your selected username, avatar (where available), score, and ranking may be displayed to other players.
+
+Do not include private or sensitive information in your username.
+
+We do not intentionally display your email address, phone number, or payment details on public leaderboards.
+
+## 6. Data Storage, Security, and Retention
+
+We take reasonable measures to protect information processed through the game.
+
+Information may be stored or processed on systems operated by our service providers.
+
+Leaderboard information may remain stored for as long as necessary to operate the leaderboard. Unity Gaming Services may retain leaderboard-related personal data indefinitely by default, unless the relevant leaderboard is reset or other applicable deletion procedures are completed.
+
+Advertising and purchase-related information may be retained by Google and other providers according to their own retention policies.
+
+No method of electronic transmission or storage is completely secure. We cannot guarantee absolute security.
+
+## 7. Data Deletion and Privacy Requests
+
+You may contact us to request access to, correction of, or deletion of information associated with your leaderboard profile.
+
+To submit a request, email:
 
 **irhanadeem015@gmail.com**
 
-Please provide the relevant in-game username and sufficient information to help us identify the leaderboard entry.
+Please include your in-game username and enough information to help us identify the relevant leaderboard entry.
 
-We will review and process valid deletion requests within a reasonable period, subject to technical and legal requirements.
+We will review valid requests and take appropriate action, subject to applicable laws and technical requirements.
 
-Information processed independently by third-party providers may be subject to their own retention and deletion policies.
+Some information may need to be handled directly by the relevant third-party provider. We may guide you to that provider when necessary.
 
-## 8. CHILDREN'S PRIVACY
+## 8. Children's Privacy and General Audience
 
-Our games are designed for general entertainment.
+Fruit Merge is a general-audience mobile game and is not specifically designed or directed toward children under the age of 13.
 
-We do not knowingly request personal contact information from children under 13 through our gameplay or leaderboard features.
+We do not knowingly collect personal information directly from children under 13 through features that request information from players.
 
-Players are encouraged to choose usernames that do not contain real names, contact information, or other private details.
+The game uses third-party services, including Google AdMob and Unity Gaming Services, which may automatically process technical information such as device identifiers, IP addresses, and gameplay-related information as described in this Privacy Policy.
 
-Parents or guardians who believe their child has disclosed personal information through a username or other game feature may contact us to request its review or removal.
+Advertising and consent settings are configured according to applicable laws, platform requirements, and the game's declared target audience.
 
-We will review such requests and take appropriate action.
+We do not knowingly use children's personal information for purposes that are prohibited by applicable law.
 
-Advertising and other third-party services may have additional requirements for children's privacy, which we seek to follow where applicable.
+Parents or guardians who believe a child has provided personal information through the game may contact us at:
 
-## 9. YOUR PRIVACY CHOICES
+**irhanadeem015@gmail.com**
 
-Players may:
+We will review the request and take appropriate action in accordance with applicable laws.
+## 9. Your Privacy Rights and Choices
 
-- Choose a username that does not reveal their identity.
-- Select an available profile avatar, where supported.
-- Contact us to request removal of their leaderboard information.
-- Adjust applicable advertising privacy preferences through their device settings or available advertising controls.
+Depending on your location and applicable law, you may have rights to:
 
-## 10. CHANGES TO THIS PRIVACY POLICY
+- Request access to personal information.
+- Request correction or deletion of personal information.
+- Withdraw or change advertising consent where applicable.
+- Object to or restrict certain processing.
+- Exercise applicable advertising opt-out rights.
 
-We may update this Privacy Policy periodically to reflect changes to our games, features, third-party services, or applicable requirements.
+You can use the in-game Privacy Choices option where it is made available to manage applicable advertising privacy preferences.
 
-Any updates will be posted on this page with a revised "Last Updated" date.
+You may also contact us at **irhanadeem015@gmail.com** to submit a privacy request.
 
-We encourage players to review this policy occasionally.
+For information about Google's advertising privacy controls, visit:
+https://myadcenter.google.com/
 
-## 11. CONTACT US
+## 10. International Data Processing
 
-If you have questions, concerns, or requests relating to this Privacy Policy, please contact:
+Our third-party service providers may process information on servers located in different countries.
+
+Where required, these providers and we use applicable safeguards for international data transfers.
+
+Your information may therefore be processed outside the country in which you live, subject to applicable privacy laws.
+
+## 11. Third-Party Privacy Policies
+
+Our game uses third-party services. Their privacy practices are governed by their own policies.
+
+Relevant policies include:
+
+- Google Privacy Policy: https://policies.google.com/privacy
+- Google Advertising Technologies: https://policies.google.com/technologies/ads
+- Unity Privacy Policy: https://unity.com/legal/privacy-policy
+
+We encourage players to review these policies.
+
+## 12. Changes to This Privacy Policy
+
+We may update this Privacy Policy when our game, services, data practices, or legal requirements change.
+
+The updated version will be published on this page with a revised "Last Updated" date.
+
+## 13. Contact Us
+
+For privacy questions, requests, or concerns, contact:
 
 **Developer:** TinyPlay Games  
 **Game:** Fruit Merge  
-**Email:** irhanadeem015@gmail.com  
-**Country:** Pakistan
+**Country:** Pakistan  
+**Email:** irhanadeem015@gmail.com
 
-We will respond to privacy-related inquiries within a reasonable time frame.
+We will review privacy-related inquiries and respond within a reasonable period.
